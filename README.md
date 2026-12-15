@@ -149,6 +149,8 @@ Resultados obtenidos:
 | Frequency no positivos | 0 |
 | Monetary no positivos | 0 |
 
+También se incorporó una validación adicional para verificar la correcta interpretación de las fechas del dataset original mediante `TRY_STRPTIME()`. La ejecución confirmó que no existen fechas inválidas (0 registros).
+
 El dataset final contiene un registro por cliente y seis columnas: un identificador y cinco variables de comportamiento.
 
 ## Consideraciones y limitaciones
