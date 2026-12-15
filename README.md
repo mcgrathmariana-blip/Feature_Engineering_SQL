@@ -2,9 +2,9 @@
 
 ## Descripción del proyecto
 
-Este proyecto desarrolla un proceso de ingeniería de características (*Feature Engineering*) utilizando SQL analítico avanzado y DuckDB sobre un dataset de transacciones de e-commerce.
+Este proyecto desarrolla un proceso de ingeniería de características (Feature Engineering) utilizando SQL analítico avanzado y DuckDB sobre un dataset de transacciones de e-commerce.
 
-El objetivo es transformar datos transaccionales en un conjunto de variables de comportamiento por cliente, que puedan utilizarse posteriormente como entrada para un modelo de Machine Learning orientado a la predicción de abandono de clientes (*Churn*).
+El objetivo es transformar datos transaccionales en un conjunto de variables de comportamiento por cliente, que puedan utilizarse posteriormente como entrada para un modelo de Machine Learning orientado a la predicción de abandono de clientes (Churn).
 
 Se implementan métricas clásicas de comportamiento RFM (Recency, Frequency y Monetary), junto con una variable de tendencia de gasto (Trend) y el gasto del mes anterior.
 
@@ -25,6 +25,10 @@ El archivo original contiene 541.909 registros y las siguientes columnas princip
 
 **Importante:** El archivo original `online_retail.csv` no está incluido en el repositorio debido a su tamaño. Para ejecutar el proyecto, es necesario descargarlo y colocarlo dentro de la carpeta `data/`, respetando el nombre del archivo.
 
+El archivo debe quedar ubicado en:
+
+`data/online_retail.csv`
+
 ## Tecnologías utilizadas
 
 - Python
@@ -38,7 +42,6 @@ El archivo original contiene 541.909 registros y las siguientes columnas princip
 Feature_Engineering_SQL/
 │
 ├── data/
-│   ├── online_retail.csv
 │   └── customer_features.csv
 │
 ├── sql/
@@ -50,12 +53,14 @@ Feature_Engineering_SQL/
 └── .gitignore
 ```
 
+**Nota:** El archivo original `online_retail.csv` debe descargarse por separado y colocarse dentro de `data/` antes de ejecutar el proyecto.
+
 ## Preparación y limpieza de datos
 
 Antes de generar las variables, se aplican los siguientes criterios:
 
 - Se excluyen los registros sin identificador de cliente (`CustomerID`).
-- Se excluyen las facturas canceladas, identificadas mediante el prefijo `C` en `InvoiceNo`.
+- Se excluyen las facturas canceladas, identificadas mediante el prefijo C en `InvoiceNo`.
 - Se descartan las cantidades iguales o inferiores a cero.
 - Se descartan los precios unitarios iguales o inferiores a cero.
 - Se convierte el campo `InvoiceDate` a formato fecha y hora.
@@ -156,14 +161,25 @@ El dataset final contiene un registro por cliente y seis columnas: un identifica
 
 ## Ejecución del proyecto
 
-1. Clonar o descargar el repositorio.
-2. Crear un entorno virtual:
+Para ejecutar el proyecto localmente, seguir estos pasos:
+
+### 1. Clonar o descargar el repositorio
+
+### 2. Descargar el dataset original
+
+Descargar el archivo `online_retail.csv` y colocarlo dentro de la carpeta `data/`.
+
+La ruta esperada es:
+
+`data/online_retail.csv`
+
+### 3. Crear un entorno virtual
 
 ```bash
 python -m venv venv
 ```
 
-3. Activar el entorno virtual.
+### 4. Activar el entorno virtual
 
 En Windows PowerShell:
 
@@ -171,13 +187,13 @@ En Windows PowerShell:
 .\venv\Scripts\Activate.ps1
 ```
 
-4. Instalar las dependencias:
+### 5. Instalar las dependencias
 
 ```bash
 pip install -r requirements.txt
 ```
 
-5. Ejecutar el proyecto:
+### 6. Ejecutar el proyecto
 
 ```bash
 python main.py
