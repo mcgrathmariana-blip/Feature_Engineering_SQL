@@ -23,9 +23,13 @@ El archivo original contiene 541.909 registros y las siguientes columnas princip
 - `CustomerID`: identificador del cliente.
 - `Country`: país del cliente.
 
-**Importante:** El archivo original `online_retail.csv` no está incluido en el repositorio debido a su tamaño. Para ejecutar el proyecto, es necesario descargarlo y colocarlo dentro de la carpeta `data/`, respetando el nombre del archivo.
+**Importante:** El archivo original `online_retail.csv` no está incluido en el repositorio debido a su tamaño. Para ejecutar el proyecto, es necesario descargarlo desde la siguiente fuente:
 
-El archivo debe quedar ubicado en:
+**Fuente del dataset:** [Online Retail Dataset](https://github.com/dbdmg/data-science-lab/raw/master/datasets/online_retail.csv).
+
+Una vez descargado, guardar el archivo con el nombre `online_retail.csv` dentro de la carpeta `data/`.
+
+La ruta esperada es:
 
 `data/online_retail.csv`
 
